@@ -1,5 +1,7 @@
 package vehicle;
 
+import Features.Enums;
+
 public class Bus implements IVehicle {
     private String vehicleNumber;
     static Enums.vehicle_Type vehicleType;

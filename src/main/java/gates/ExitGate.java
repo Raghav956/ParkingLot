@@ -10,14 +10,16 @@ public class ExitGate {
         this.gateId=gateId;
         isOperational=true;
     }
+    public String getGateID()
+    {
+    	return gateId;
+    }
     public Boolean isGateOperational()
     {
         return isOperational;
     }
     void processVehicleExit(IVehicle vehicle){
-    //Get desired vehicle spot size
-        //search for availble spot
-        //create a ticket
+   
     }
 
 }

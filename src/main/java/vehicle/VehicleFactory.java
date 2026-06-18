@@ -1,5 +1,7 @@
 package vehicle;
 
+import Features.Enums;
+
 public class VehicleFactory {
     static IVehicle createVehicle(Enums.vehicle_Type type, String number)
     {

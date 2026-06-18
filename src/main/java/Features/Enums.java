@@ -1,3 +1,5 @@
+package Features;
+
 public class Enums {
     public enum vehicle_Type{
         CAR,
@@ -12,7 +14,7 @@ public class Enums {
     }
     public enum spot_Status{
         AVAILABLE,
-        BLOCKED
+        BLOCKED,BOOKED
     }
     public enum ticket_Status{
         PENDING,
@@ -24,5 +26,9 @@ public class Enums {
         DEBIT,
         UPI
     }
+    public enum payment_Status{
+    	PENDING,SUCCESS
+    }
 
 }
+
