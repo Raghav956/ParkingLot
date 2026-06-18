@@ -1,0 +1,25 @@
+package vehicle;
+
+public class Car implements IVehicle {
+private String vehicleNumber;
+static Enums.vehicle_Type vehicleType;
+    public Car(String vehicleNumber)
+    {
+    this.vehicleNumber=vehicleNumber;
+    vehicleType= Enums.vehicle_Type.CAR;
+    }
+    @Override
+    public String getVehicleNumber() {
+        return this.vehicleNumber;
+    }
+
+    @Override
+    public Enums.vehicle_Type getvehicleType() {
+        return vehicleType;
+    }
+
+    @Override
+    public Enums.spot_Size getVehicleSpotSize() {
+        return Enums.spot_Size.MEDIUM;
+    }
+}
