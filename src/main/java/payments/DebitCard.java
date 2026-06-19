@@ -1,7 +1,7 @@
 package payments;
 
-import Features.Enums;
-import Features.Enums.payment_Status;
+import features.Enums;
+import features.Enums.payment_Status;
 
 public class DebitCard implements IPaymentMethod{
 	@Override

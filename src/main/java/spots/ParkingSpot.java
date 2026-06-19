@@ -1,6 +1,6 @@
 package spots;
 
-import Features.Enums;
+import features.Enums;
 import vehicle.IVehicle;
 
 public class ParkingSpot {
@@ -9,12 +9,12 @@ private Enums.spot_Size spotSize;
 private Enums.spot_Status spotStatus;
 private IVehicle parkedVehicle=null;
 
-ParkingSpot(String spotID,Enums.spot_Size spotSize,IVehicle parkedVehicle)
+public ParkingSpot(String spotID,Enums.spot_Size spotSize )
 {
 	this.spotID=spotID;
 	this.spotSize=spotSize;
 	spotStatus=Enums.spot_Status.AVAILABLE;
-	this.parkedVehicle=parkedVehicle;
+	
 	
 	
 }
@@ -52,4 +52,12 @@ public IVehicle getparkedVehicle()
 	 spotStatus=Enums.spot_Status.AVAILABLE;
 	 this.parkedVehicle=null;
  }
+ public boolean isSpotAvailable()
+ {
+	 if(this.spotStatus==Enums.spot_Status.AVAILABLE)
+		 return true;
+	 else return false;
+	 
+ }
+ 
 }

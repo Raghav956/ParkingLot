@@ -1,6 +1,6 @@
 package payments;
 
-import Features.Enums;
+import features.Enums;
 
 public interface IPaymentMethod {
 	Enums.payment_Status makePayment(int amount);

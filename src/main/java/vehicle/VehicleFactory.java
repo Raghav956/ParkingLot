@@ -1,28 +1,29 @@
 package vehicle;
 
-import Features.Enums;
+import features.Enums;
 
 public class VehicleFactory {
-    static IVehicle createVehicle(Enums.vehicle_Type type, String number)
+    public static IVehicle createVehicle(Enums.vehicle_Type type, String number)
     {
         switch(type)
 
         {
-            case Enums.vehicle_Type.CAR:
+        
+            case CAR:
             {
                 return new Car(number);
             }
-            case Enums.vehicle_Type.BIKE:
+            case BIKE:
             {
                 return new Bike(number);
             }
-            case Enums.vehicle_Type.BUS:
+            case BUS:
             {
                 return new Bus(number);
             }
             default:
             {
-                return null;
+            	throw new IllegalArgumentException("Unsupported vehicle type: " + type);
             }
 
 

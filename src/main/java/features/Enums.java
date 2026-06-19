@@ -1,4 +1,4 @@
-package Features;
+package features;
 
 public class Enums {
     public enum vehicle_Type{
